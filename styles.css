@@ -1,4 +1,29 @@
-:root{--gold:#e9ad28;--gold-bright:#ffd65c;--ink:#111111;--cream:#eee5cf;--paper:#f8f2e5;--blue:#143f55;--blue-deep:#092b37;--red:#ad442f;--white:#ffffff;--line:rgba(17,17,17,0.18);--shell:min(1380px,calc(100vw - 64px));--display:"Archivo Black",Impact,sans-serif;--body:"DM Sans",Arial,sans-serif}
+/* =========================================================
+   GOLDEN DAYS — "Refreshing Summer Fun" palette
+   Palette:
+   Sky Blue (Light)  #8ECAE6
+   Blue Green        #219EBC
+   Deep Space Blue   #023047
+   Amber Flame       #FFB703
+   Tiger Orange      #FB8500
+========================================================== */
+
+:root{
+  --gold:#FFB703;          /* Amber Flame */
+  --gold-bright:#FB8500;   /* Tiger Orange (hover state) */
+  --ink:#023047;           /* Deep Space Blue */
+  --cream:#D6EEF8;         /* light sky tint of Sky Blue */
+  --paper:#F3FAFD;         /* lightest sky tint */
+  --blue:#219EBC;          /* Blue Green */
+  --blue-deep:#023047;     /* Deep Space Blue */
+  --orange:#FB8500;        /* Tiger Orange */
+  --sky:#8ECAE6;           /* Sky Blue (Light) */
+  --white:#ffffff;
+  --line:rgba(2,48,71,0.18);
+  --shell:min(1380px,calc(100vw - 64px));
+  --display:"Archivo Black",Impact,sans-serif;
+  --body:"DM Sans",Arial,sans-serif
+}
 
 *{box-sizing:border-box}
 
@@ -89,7 +114,7 @@ button,input{font:inherit}
   position:fixed;
   top:0;
   color:var(--ink);
-  background:rgba(251,248,239,.96);
+  background:rgba(243,250,253,.96);
   backdrop-filter:blur(12px);
   box-shadow:0 1px 0 rgba(0,0,0,.12)
 }
@@ -183,7 +208,7 @@ button,input{font:inherit}
 
   padding:10px 16px 14px;
 
-  background:rgba(9,43,55,.96);
+  background:rgba(2,48,71,.96);
   color:var(--white);
 
   box-shadow:0 14px 28px rgba(0,0,0,.18);
@@ -293,8 +318,8 @@ button,input{font:inherit}
   background-image:
     linear-gradient(
       125deg,
-      rgba(9,43,55,.18),
-      rgba(9,43,55,.03)
+      rgba(2,48,71,.18),
+      rgba(2,48,71,.03)
     ),
     url("hero.jpg");
   background-position:center 45%;
@@ -310,8 +335,8 @@ button,input{font:inherit}
   inset:0;
   background:linear-gradient(
     135deg,
-    rgba(20,63,85,.35),
-    rgba(217,87,63,.08)
+    rgba(33,158,188,.35),
+    rgba(251,133,0,.08)
   )
 }
 
@@ -508,7 +533,7 @@ button,input{font:inherit}
 }
 
 .eyebrow.light{
-  color:rgba(255,255,255,.72)
+  color:var(--sky)
 }
 
 .display-heading{
@@ -602,19 +627,19 @@ button,input{font:inherit}
 
 .image-parade{
   background-image:
-    linear-gradient(135deg,rgba(9,43,58,.25),transparent),
+    linear-gradient(135deg,rgba(2,48,71,.25),transparent),
     url("parade.jpg")
 }
 
 .image-fair{
   background-image:
-    linear-gradient(135deg,rgba(9,43,58,.18),transparent),
+    linear-gradient(135deg,rgba(2,48,71,.18),transparent),
     url("street-fair.jpg")
 }
 
 .image-ducks{
   background-image:
-    linear-gradient(135deg,rgba(9,43,58,.16),transparent),
+    linear-gradient(135deg,rgba(2,48,71,.16),transparent),
     url("duck-race.jpg")
 }
 
@@ -854,7 +879,7 @@ button,input{font:inherit}
   gap:25px;
   align-items:center;
   min-height:112px;
-  border-bottom:1px solid rgba(17,17,17,.48);
+  border-bottom:1px solid rgba(2,48,71,.48);
   transition:
     padding .2s ease,
     background .2s ease
@@ -992,8 +1017,8 @@ button,input{font:inherit}
   inset:0;
   z-index:-2;
   background:
-    radial-gradient(circle at 18% 28%,rgba(233,173,40,.12),transparent 28%),
-    linear-gradient(120deg,rgba(173,68,47,.16),transparent 42%),
+    radial-gradient(circle at 18% 28%,rgba(255,183,3,.12),transparent 28%),
+    linear-gradient(120deg,rgba(251,133,0,.16),transparent 42%),
     repeating-linear-gradient(
       90deg,
       rgba(255,255,255,.018) 0,
@@ -1052,7 +1077,7 @@ button,input{font:inherit}
   overflow:hidden;
   border:2px solid rgba(255,255,255,.18);
   box-shadow:
-    18px 20px 0 var(--red),
+    18px 20px 0 var(--orange),
     28px 31px 0 rgba(0,0,0,.24),
     0 30px 70px rgba(0,0,0,.32);
   transform:rotate(-1.4deg)
@@ -1173,7 +1198,7 @@ button,input{font:inherit}
 .jail-contact-card a{
   color:var(--gold);
   font-weight:700;
-  border-bottom:1px solid rgba(233,173,40,.45)
+  border-bottom:1px solid rgba(255,183,3,.45)
 }
 
 .jail-contact-card a:hover{
@@ -1247,7 +1272,7 @@ button,input{font:inherit}
     max-width:520px;
     margin-inline:auto;
     box-shadow:
-      9px 11px 0 var(--red),
+      9px 11px 0 var(--orange),
       15px 18px 0 rgba(0,0,0,.24);
     transform:rotate(-.7deg)
   }
@@ -1297,7 +1322,7 @@ button,input{font:inherit}
 }
 
 .partner-heading em{
-  color:var(--red);
+  color:var(--blue);
   font-style:normal
 }
 
@@ -1369,7 +1394,7 @@ button,input{font:inherit}
 /* ABOUT */
 
 .about{
-  background:var(--red);
+  background:var(--blue);
   color:var(--white)
 }
 
@@ -1387,7 +1412,7 @@ button,input{font:inherit}
 .about-copy p{
   font-size:18px;
   line-height:1.55;
-  color:rgba(255,255,255,.88)
+  color:rgba(255,255,255,.92)
 }
 
 .light-link{
@@ -1440,7 +1465,7 @@ button,input{font:inherit}
 }
 
 .signup-form input::placeholder{
-  color:rgba(17,17,17,.62)
+  color:rgba(2,48,71,.62)
 }
 
 .signup-form button{
@@ -1623,7 +1648,7 @@ button,input{font:inherit}
   }
 
   .mobile-events-dropdown[open] summary::after{
-    content:"ÃƒÆ’Ã‚Â¢Ãƒâ€¹Ã¢â‚¬ ÃƒÂ¢Ã¢â€šÂ¬Ã¢â€žÂ¢"
+    content:"−"
   }
 
   .mobile-events-submenu{
@@ -1949,7 +1974,7 @@ button,input{font:inherit}
 
 .anniversary-banner{
   background:var(--gold);
-  border-bottom:1px solid rgba(17,17,17,.45)
+  border-bottom:1px solid rgba(2,48,71,.45)
 }
 
 .anniversary-banner a{
@@ -1985,7 +2010,7 @@ button,input{font:inherit}
 .banner-divider{
   width:34px;
   height:1px;
-  background:rgba(17,17,17,.65)
+  background:rgba(2,48,71,.65)
 }
 
 .site-header{
@@ -2072,7 +2097,7 @@ button,input{font:inherit}
 
 .hero-overline{
   margin:0 0 13px 5px;
-  color:rgba(255,255,255,.72);
+  color:var(--sky);
   font-family:var(--display);
   font-size:11px;
   letter-spacing:.2em
@@ -2134,7 +2159,7 @@ button,input{font:inherit}
   position:relative;
   overflow:hidden;
   background:var(--cream);
-  border-bottom:1px solid rgba(17,17,17,.16);
+  border-bottom:1px solid rgba(2,48,71,.16);
   isolation:isolate
 }
 
@@ -2154,7 +2179,7 @@ button,input{font:inherit}
   font-size:clamp(190px,25vw,365px);
   line-height:.72;
   letter-spacing:-.17em;
-  text-shadow:6px 6px 0 rgba(17,17,17,.06)
+  text-shadow:6px 6px 0 rgba(2,48,71,.06)
 }
 
 .anniversary-number span:last-child{
@@ -2282,7 +2307,7 @@ button,input{font:inherit}
   left:-2vw;
   bottom:-44px;
   z-index:-1;
-  color:rgba(17,17,17,.028);
+  color:rgba(2,48,71,.028);
   font-family:var(--display);
   font-size:clamp(120px,18vw,290px);
   line-height:.8;
@@ -2294,8 +2319,8 @@ button,input{font:inherit}
   display:grid;
   grid-template-columns:repeat(3,1fr);
   margin-top:48px;
-  border-top:1px solid rgba(17,17,17,.35);
-  border-bottom:1px solid rgba(17,17,17,.35)
+  border-top:1px solid rgba(2,48,71,.35);
+  border-bottom:1px solid rgba(2,48,71,.35)
 }
 
 .history-milestone{
@@ -2304,7 +2329,7 @@ button,input{font:inherit}
   display:flex;
   flex-direction:column;
   justify-content:center;
-  border-right:1px solid rgba(17,17,17,.25)
+  border-right:1px solid rgba(2,48,71,.25)
 }
 
 .history-milestone:not(:first-child){
@@ -2316,7 +2341,7 @@ button,input{font:inherit}
 }
 
 .history-year{
-  color:var(--red);
+  color:var(--blue);
   font-family:var(--display);
   font-size:34px;
   line-height:1;
@@ -2338,7 +2363,7 @@ button,input{font:inherit}
   grid-template-columns:repeat(3,1fr);
   margin-top:55px;
   border-top:2px solid var(--ink);
-  border-bottom:1px solid rgba(17,17,17,.3)
+  border-bottom:1px solid rgba(2,48,71,.3)
 }
 
 .anniversary-stats > div{
@@ -2347,7 +2372,7 @@ button,input{font:inherit}
   gap:16px;
   min-height:115px;
   padding:20px 24px 20px 0;
-  border-right:1px solid rgba(17,17,17,.3)
+  border-right:1px solid rgba(2,48,71,.3)
 }
 
 .anniversary-stats > div:not(:first-child){
@@ -2360,7 +2385,7 @@ button,input{font:inherit}
 
 .anniversary-stats strong{
   font-family:var(--display);
-  color:var(--red);
+  color:var(--blue);
   font-size:48px;
   line-height:1;
   letter-spacing:-.06em
@@ -2402,7 +2427,7 @@ button,input{font:inherit}
 }
 
 .era-manifesto strong{
-  color:var(--red);
+  color:var(--blue);
   font-family:var(--display)
 }
 
@@ -2463,7 +2488,7 @@ button,input{font:inherit}
 
 .date-band-side{
   min-width:220px;
-  border-left:1px solid rgba(17,17,17,.42);
+  border-left:1px solid rgba(2,48,71,.42);
   padding:25px;
   display:flex;
   flex-direction:column;
@@ -2499,7 +2524,7 @@ button,input{font:inherit}
   position:absolute;
   right:-1vw;
   top:60px;
-  color:rgba(17,17,17,.035);
+  color:rgba(2,48,71,.035);
   font-family:var(--display);
   font-size:clamp(260px,31vw,510px);
   line-height:.75;
@@ -2517,7 +2542,7 @@ button,input{font:inherit}
   position:absolute;
   right:-1vw;
   bottom:-30px;
-  color:rgba(17,17,17,.06);
+  color:rgba(2,48,71,.06);
   font-family:var(--display);
   font-size:clamp(80px,11vw,160px);
   line-height:1;
@@ -2665,7 +2690,7 @@ button,input{font:inherit}
     min-height:84px;
     padding:16px 0;
     border-right:0;
-    border-bottom:1px solid rgba(17,17,17,.25)
+    border-bottom:1px solid rgba(2,48,71,.25)
   }
 
   .anniversary-stats > div:last-child{
@@ -2717,7 +2742,7 @@ button,input{font:inherit}
   .date-band-side{
     min-width:0;
     border-left:0;
-    border-top:1px solid rgba(17,17,17,.42);
+    border-top:1px solid rgba(2,48,71,.42);
     padding:15px 0;
     flex-direction:row;
     justify-content:space-between
@@ -2732,7 +2757,7 @@ button,input{font:inherit}
     min-height:72px;
     padding:14px 0;
     border-right:0;
-    border-bottom:1px solid rgba(17,17,17,.22)
+    border-bottom:1px solid rgba(2,48,71,.22)
   }
 
   .history-milestone:last-child{
@@ -2843,11 +2868,11 @@ button,input{font:inherit}
 }
 
 .festival-calendar::before{
-  content:"â€™27";
+  content:"’27";
   position:absolute;
   right:-2vw;
   top:40px;
-  color:rgba(17,17,17,.045);
+  color:rgba(2,48,71,.045);
   font-family:var(--display);
   font-size:clamp(250px,31vw,500px);
   line-height:.8;
@@ -2977,13 +3002,13 @@ button,input{font:inherit}
   display:grid;
   grid-template-columns:205px 1fr;
   min-height:230px;
-  border-bottom:2px solid rgba(17,17,17,.55)
+  border-bottom:2px solid rgba(2,48,71,.55)
 }
 
 .calendar-date{
   position:relative;
   padding:27px 26px 25px 0;
-  border-right:1px solid rgba(17,17,17,.45);
+  border-right:1px solid rgba(2,48,71,.45);
   display:flex;
   flex-direction:column;
   align-items:flex-start
@@ -3041,8 +3066,8 @@ button,input{font:inherit}
   display:flex;
   flex-direction:column;
   justify-content:flex-end;
-  background:rgba(248,242,229,.92);
-  border:1px solid rgba(17,17,17,.32);
+  background:rgba(243,250,253,.92);
+  border:1px solid rgba(2,48,71,.32);
   overflow:hidden;
   transition:
     transform .2s ease,
@@ -3056,7 +3081,7 @@ button,input{font:inherit}
   top:0;
   width:7px;
   height:100%;
-  background:var(--red);
+  background:var(--orange);
   transform:scaleY(.23);
   transform-origin:top;
   transition:transform .25s ease
@@ -3075,7 +3100,7 @@ button,input{font:inherit}
   position:absolute;
   top:20px;
   left:24px;
-  color:rgba(17,17,17,.6)
+  color:rgba(2,48,71,.6)
 }
 
 .calendar-event-card h3{
@@ -3231,7 +3256,7 @@ button,input{font:inherit}
     min-height:0;
     padding:22px 0 18px;
     border-right:0;
-    border-bottom:1px solid rgba(17,17,17,.35);
+    border-bottom:1px solid rgba(2,48,71,.35);
     flex-direction:row;
     align-items:baseline;
     gap:12px
@@ -3806,8 +3831,6 @@ section[id]{
     font-size:clamp(38px,12.6vw,48px)
   }
 
-  
-
   .event-card,
   .event-card-tall{
     min-height:440px
@@ -3854,7 +3877,7 @@ section[id]{
   margin-top:42px;
   padding:48px 0 12px;
   text-align:center;
-  border-top:2px solid rgba(17,17,17,.55)
+  border-top:2px solid rgba(2,48,71,.55)
 }
 
 .calendar-community-label{
@@ -3978,8 +4001,8 @@ section[id]{
   inset:0;
   z-index:-2;
   background:
-    radial-gradient(circle at 82% 18%,rgba(233,173,40,.16),transparent 27%),
-    linear-gradient(135deg,rgba(20,63,85,.78),rgba(9,43,55,.96) 55%),
+    radial-gradient(circle at 82% 18%,rgba(255,183,3,.16),transparent 27%),
+    linear-gradient(135deg,rgba(2,48,71,.78),rgba(2,48,71,.96) 55%),
     repeating-linear-gradient(
       90deg,
       rgba(255,255,255,.018) 0,
